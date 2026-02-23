@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html lang="ko"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Woori Doggy - Splash Screen</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#2bee6c",
+              "background-light": "#fdfcf0", // Soft cream/pastel yellow tint
+              "background-dark": "#102216",
+              "neutral-warm": "#f3f2e4",
+            },
+            fontFamily: {
+              "display": ["Plus Jakarta Sans", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<!-- Main Splash Container -->
+<div class="relative flex flex-col items-center justify-between h-screen w-full max-w-md mx-auto overflow-hidden px-8 pb-16 pt-24">
+<!-- Top Spacer for iOS Notch/Safe Area -->
+<div class="h-10"></div>
+<!-- Center Branding Section -->
+<div class="flex flex-col items-center justify-center flex-grow space-y-8">
+<!-- Minimalist Dog Logo Container -->
+<div class="relative group">
+<!-- Soft Glow behind logo -->
+<div class="absolute -inset-4 bg-primary/20 rounded-full blur-2xl opacity-50"></div>
+<!-- Main Logo Wrapper -->
+<div class="relative bg-white dark:bg-slate-800 p-8 rounded-xl shadow-xl shadow-primary/5 border border-primary/10">
+<span class="material-symbols-outlined text-primary text-[120px] leading-none" style="font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 48;">
+                        pets
+                    </span>
+<!-- Small Accent Decor -->
+<div class="absolute -top-2 -right-2 bg-primary text-white p-2 rounded-full shadow-lg">
+<span class="material-symbols-outlined text-sm block">favorite</span>
+</div>
+</div>
+</div>
+<!-- App Title Text -->
+<div class="text-center space-y-2">
+<h1 class="text-slate-900 dark:text-slate-100 text-4xl font-extrabold tracking-tight">
+                    Woori <span class="text-primary">Doggy</span>
+</h1>
+<p class="text-slate-500 dark:text-slate-400 text-xl font-medium tracking-wide">
+                    우리 강아지
+                </p>
+</div>
+</div>
+<!-- Bottom Loading Indicator Section -->
+<div class="w-full max-w-[240px] flex flex-col items-center space-y-6">
+<div class="flex items-center space-y-1 flex-col">
+<p class="text-slate-400 dark:text-slate-500 text-sm font-semibold uppercase tracking-widest">
+                    Starting...
+                </p>
+<div class="w-full h-1.5 bg-neutral-warm dark:bg-slate-800 rounded-full overflow-hidden mt-3">
+<!-- Progress bar fill - width manually set for static design representation -->
+<div class="h-full bg-primary rounded-full" style="width: 45%;"></div>
+</div>
+</div>
+<!-- Secondary Subtext -->
+<p class="text-slate-400 dark:text-slate-600 text-[10px] text-center uppercase tracking-tighter opacity-60">
+                Premium Wellness Tracking
+            </p>
+</div>
+<!-- Decorative Pattern Background -->
+<div class="absolute inset-0 -z-10 pointer-events-none opacity-40">
+<div class="absolute top-[-10%] left-[-10%] w-64 h-64 bg-primary/10 rounded-full blur-[100px]"></div>
+<div class="absolute bottom-[-5%] right-[-5%] w-80 h-80 bg-primary/5 rounded-full blur-[100px]"></div>
+</div>
+</div>
+<!-- Background Image Asset (Abstract Pattern) -->
+<div class="hidden">
+<img class="object-cover" data-alt="Cute happy golden retriever dog smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIcYZdrtlsDlrdXJWbwZlXaaNZsh3p1sBBOJ2jod-ZL5EGLJLYFjQx-aOtUL4s3hfxuhcVisZjDZrb4eacVLfn2EvGgcVJsShTxThyC9lPQslW8OvZPQ_lv9ENydItV9f1QR0WFbuqSsOU4icmpZ1T1y3MIOqotyZDtkmYxyeF0Ut-umLDgjlHlmZ3BcrSMixMN9VKiD8-cn6ukBnHZC09MVuM-u2nZTrBMvrlcfhDfkMq3dyhmOcGxAByMaPXQzzhIuEuvfwnK4s"/>
+</div>
+</body></html>

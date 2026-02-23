@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2bee6c",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans"]
+                    },
+                    borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        .map-gradient {
+            background: linear-gradient(180deg, rgba(246, 248, 246, 0.8) 0%, rgba(246, 248, 246, 0) 20%, rgba(246, 248, 246, 0) 80%, rgba(246, 248, 246, 0.9) 100%);
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark font-display antialiased">
+<div class="relative flex h-screen w-full flex-col overflow-hidden mx-auto max-w-[430px] shadow-2xl bg-white">
+<!-- Full Screen Map Background -->
+<div class="absolute inset-0 z-0 bg-slate-200" data-location="Seoul, South Korea" style="">
+<img alt="Detailed city map with park areas and walking trails" class="w-full h-full object-cover opacity-80" data-alt="Detailed map showing green parks and walking paths" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDL8RB5BFgEQJsX71r_3OyhCkOvFqkgizH0r95TBfx1ZMe50dNtgoOszzBy7Ado2JpdoCTUXs3j5A9XvIF4tPqMaTgOqYxl9LsBXDf4hxOajQXiEhkW0vKkxikWaTAcjAU17I4d3fGnN3KOdvGNqxLHG_5jav_dcPylzTG7arYFLYZ8LewpylexNvS-WvjCje4oekMEhmjiY11_bE_l8E2yYLgv455BDK0dUvBWcOJa2dchLQ3EH6gtPe1tllW5giq87HDp4AvXilI"/>
+<!-- Path Trail (SVG Overlay) -->
+<svg class="absolute inset-0 w-full h-full pointer-events-none" viewbox="0 0 430 932">
+<path class="drop-shadow-sm opacity-90" d="M100,800 Q150,750 180,600 T250,450 T320,300" fill="none" stroke="#2bee6c" stroke-linecap="round" stroke-linejoin="round" stroke-width="8"></path>
+<circle cx="320" cy="300" fill="white" r="10" stroke="#2bee6c" stroke-width="4"></circle>
+<circle cx="320" cy="300" fill="#2bee6c" r="4"></circle>
+</svg>
+<div class="absolute inset-0 map-gradient pointer-events-none"></div>
+</div>
+<!-- Header Controls -->
+<div class="relative z-10 flex flex-col gap-4 p-4 pt-6">
+<div class="flex items-center justify-between">
+<button class="flex size-11 items-center justify-center rounded-full glass-panel text-slate-900 shadow-sm border border-white/50">
+<span class="material-symbols-outlined text-2xl">arrow_back_ios_new</span>
+</button>
+<div class="flex flex-col items-center">
+<h2 class="text-slate-900 text-sm font-bold tracking-tight">Woori Doggy</h2>
+<div class="flex items-center gap-1">
+<span class="size-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-slate-500">Live Tracking</span>
+</div>
+</div>
+<button class="flex size-11 items-center justify-center rounded-full glass-panel text-slate-900 shadow-sm border border-white/50">
+<span class="material-symbols-outlined text-2xl">settings</span>
+</button>
+</div>
+<!-- Floating Stats Header -->
+<div class="glass-panel rounded-2xl p-5 shadow-lg border border-white/60 flex items-center justify-between">
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Distance</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-slate-900">2.84</span>
+<span class="text-base font-bold text-slate-500">km</span>
+</div>
+</div>
+<div class="h-10 w-[1px] bg-slate-200"></div>
+<div class="flex flex-col">
+<span class="text-xs font-semibold text-slate-400 uppercase tracking-wider">Duration</span>
+<div class="flex items-baseline gap-1">
+<span class="text-3xl font-extrabold text-slate-900">24:18</span>
+</div>
+</div>
+<div class="relative flex items-center justify-center">
+<svg class="size-16 -rotate-90">
+<circle class="text-slate-100" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-width="6"></circle>
+<circle class="text-primary" cx="32" cy="32" fill="transparent" r="28" stroke="currentColor" stroke-dasharray="175.9" stroke-dashoffset="26.3" stroke-width="6"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="text-[10px] font-extrabold text-slate-900">85%</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Side Quick Actions -->
+<div class="relative z-10 mt-auto mb-4 flex flex-col items-end gap-3 px-4">
+<button class="flex size-12 items-center justify-center rounded-full glass-panel text-slate-700 shadow-md border border-white/50 hover:bg-white">
+<span class="material-symbols-outlined">layers</span>
+</button>
+<button class="flex size-12 items-center justify-center rounded-full glass-panel text-slate-700 shadow-md border border-white/50 hover:bg-white">
+<span class="material-symbols-outlined">my_location</span>
+</button>
+<div class="h-4"></div>
+<!-- Special Spot Recorder -->
+<button class="flex items-center gap-3 glass-panel rounded-full pl-4 pr-2 py-2 shadow-lg border border-white/60 group">
+<span class="text-sm font-bold text-slate-700">Record Spot</span>
+<div class="size-10 rounded-full bg-amber-400 text-white flex items-center justify-center shadow-sm">
+<span class="material-symbols-outlined text-2xl">sticky_note_2</span>
+</div>
+</button>
+</div>
+<!-- Bottom Action Hub -->
+<div class="relative z-10 glass-panel rounded-t-[2.5rem] p-6 pb-10 shadow-[0_-10px_25px_rgba(0,0,0,0.05)] border-t border-white/80">
+<div class="flex items-center justify-between gap-6">
+<!-- Camera Button -->
+<div class="flex flex-col items-center gap-2">
+<button class="flex size-14 items-center justify-center rounded-full bg-slate-100 text-slate-700 hover:bg-slate-200 transition-colors">
+<span class="material-symbols-outlined text-2xl">photo_camera</span>
+</button>
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Moment</span>
+</div>
+<!-- Main Pause Button -->
+<div class="flex-1 flex flex-col items-center gap-2">
+<button class="flex h-20 w-full items-center justify-center rounded-full bg-primary text-slate-900 shadow-[0_8px_20px_rgba(43,238,108,0.3)] hover:scale-[0.98] transition-transform">
+<span class="material-symbols-outlined text-4xl font-bold">pause</span>
+</button>
+<span class="text-xs font-extrabold text-slate-900 uppercase tracking-[0.2em]">Pause Walk</span>
+</div>
+<!-- Stop Button -->
+<div class="flex flex-col items-center gap-2">
+<button class="flex size-14 items-center justify-center rounded-full bg-rose-50 text-rose-500 hover:bg-rose-100 transition-colors">
+<span class="material-symbols-outlined text-2xl">stop_circle</span>
+</button>
+<span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Finish</span>
+</div>
+</div>
+<!-- Active Dog Card (Mini) -->
+<div class="mt-6 flex items-center justify-between px-2">
+<div class="flex items-center gap-3">
+<div class="relative">
+<img alt="Happy Golden Retriever puppy" class="size-10 rounded-full object-cover border-2 border-primary" data-alt="Profile picture of a smiling golden retriever" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCbz4Cx5brvVi_AsCMlH1VYQyMQyEOyHrY6PgIllRpOxpNTHPiKYMKjPwjAxvAn0JsMUf2JAl7mdPw4LVJr1lL7_9l8eSEze1eNz26NJ5TdQJYM5Vml_bsBLtjL6tkHNXT6GGPgUKjXpncuX25WryLSg1Dkfj6quz5Mo95DOtNj16RUcA9FPpSKVEt2XtONOI3DV3UJa6D99KlzoAMXLi8QdfMGPiNA3dXbVInF2ucnBEkoMG6pMlex3WaBoI_GI9E4B1Hjjbrn-OM"/>
+<div class="absolute -bottom-1 -right-1 size-4 bg-primary rounded-full border-2 border-white flex items-center justify-center">
+<span class="material-symbols-outlined text-[8px] text-white font-bold">pets</span>
+</div>
+</div>
+<div>
+<h4 class="text-sm font-bold text-slate-900 leading-none">Mango</h4>
+<p class="text-[10px] font-semibold text-slate-400 mt-1 uppercase">Walking Active</p>
+</div>
+</div>
+<div class="flex -space-x-2">
+<div class="size-8 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-slate-500">eco</span>
+</div>
+<div class="size-8 rounded-full border-2 border-white bg-slate-100 flex items-center justify-center">
+<span class="material-symbols-outlined text-xs text-slate-500">local_fire_department</span>
+</div>
+</div>
+</div>
+</div>
+<!-- iOS Home Indicator Spacing -->
+<div class="h-2 bg-white w-full"></div>
+</div>
+</body></html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Pro Membership Features - Woori Doggy</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#2bee6c",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#102216",
+                        "pro-gold": "#D4AF37",
+                        "pro-purple": "#6b46c1",
+                    },
+                    fontFamily: {
+                        "display": ["Plus Jakarta Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .premium-gradient {
+            background: linear-gradient(135deg, #6b46c1 0%, #4a148c 100%);
+        }
+        .gold-border {
+            border: 2px solid #D4AF37;
+        }
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300">
+<!-- Header / Navigation -->
+<header class="sticky top-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md px-4 py-4 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-pro-gold" style="font-variation-settings: 'FILL' 1">stars</span>
+<h1 class="text-lg font-bold tracking-tight">Woori Doggy Pro</h1>
+</div>
+<button class="size-10 flex items-center justify-center rounded-full bg-slate-200/50 dark:bg-slate-800/50">
+<span class="material-symbols-outlined text-xl">close</span>
+</button>
+</header>
+<main class="pb-32">
+<!-- Hero Section -->
+<div class="px-4 pt-2">
+<div class="relative overflow-hidden rounded-xl h-64 w-full premium-gradient flex items-end p-6 group">
+<!-- Abstract Dog Illustration Background -->
+<div class="absolute inset-0 opacity-40 bg-[url('https://images.unsplash.com/photo-1516733725897-1aa73b87c8e8?q=80&amp;w=2070&amp;auto=format&amp;fit=crop')] bg-cover bg-center" data-alt="Golden retriever playing in a purple misty field"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<div class="relative z-10 w-full">
+<span class="inline-block bg-pro-gold text-white text-[10px] font-bold uppercase tracking-widest px-2 py-1 rounded-full mb-2">Exclusive Access</span>
+<h2 class="text-3xl font-extrabold text-white leading-tight">Elevate Your Dog's Happiness</h2>
+</div>
+</div>
+<p class="mt-4 text-slate-600 dark:text-slate-400 text-center text-sm leading-relaxed px-6">
+                Unlock advanced insights and emotional tracking tools designed to help you understand your best friend better.
+            </p>
+</div>
+<!-- Features List -->
+<div class="px-4 mt-8 space-y-4">
+<h3 class="text-xs font-bold uppercase tracking-widest text-slate-500 px-2">Premium Features</h3>
+<!-- Feature 1 -->
+<div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-primary/20 dark:bg-primary/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1">mood</span>
+</div>
+<div>
+<h4 class="font-bold text-base">Doggy's Emotions</h4>
+<p class="text-sm text-slate-500 leading-snug">AI-driven behavioral insights to translate your dog's moods and daily emotions.</p>
+</div>
+</div>
+<!-- Feature 2 -->
+<div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-pro-purple/20 dark:bg-pro-purple/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-pro-purple" style="font-variation-settings: 'FILL' 1">monitoring</span>
+</div>
+<div>
+<h4 class="font-bold text-base">Advanced Statistics</h4>
+<p class="text-sm text-slate-500 leading-snug">Deep-dive reports on health trends, calories burned, and seasonal walking patterns.</p>
+</div>
+</div>
+<!-- Feature 3 -->
+<div class="flex items-start gap-4 p-4 rounded-xl bg-white dark:bg-slate-900 border border-slate-100 dark:border-slate-800 shadow-sm">
+<div class="size-12 rounded-full bg-pro-gold/20 dark:bg-pro-gold/10 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-pro-gold" style="font-variation-settings: 'FILL' 1">verified_user</span>
+</div>
+<div>
+<h4 class="font-bold text-base">Priority Vet Chat</h4>
+<p class="text-sm text-slate-500 leading-snug">24/7 instant messaging with certified veterinary professionals for peace of mind.</p>
+</div>
+</div>
+</div>
+<!-- Pricing Selection -->
+<div class="px-4 mt-10">
+<div class="flex items-center justify-center gap-4 mb-6">
+<span class="text-sm font-medium opacity-60">Monthly</span>
+<div class="w-12 h-6 rounded-full bg-primary p-1 flex items-center justify-end">
+<div class="size-4 rounded-full bg-white shadow-sm"></div>
+</div>
+<span class="text-sm font-bold">Yearly</span>
+<span class="text-[10px] font-bold bg-primary/20 text-primary-dark dark:text-primary px-2 py-0.5 rounded-full">Save 40%</span>
+</div>
+<div class="grid grid-cols-1 gap-4">
+<div class="relative p-6 rounded-xl border-2 border-pro-gold bg-white dark:bg-slate-900 shadow-lg">
+<div class="absolute -top-3 right-6 bg-pro-gold text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">Best Value</div>
+<div class="flex justify-between items-center mb-2">
+<span class="font-bold text-lg">Annual Plan</span>
+<div class="text-right">
+<span class="text-2xl font-black text-slate-900 dark:text-slate-100">$79.99</span>
+<span class="text-xs text-slate-500 block">/year</span>
+</div>
+</div>
+<p class="text-xs text-slate-400">Roughly $6.66 per month. Billed annually.</p>
+</div>
+</div>
+</div>
+<div class="px-8 mt-6 text-center">
+<p class="text-[11px] text-slate-400">By upgrading, you agree to our Terms of Service. Payment will be charged to your App Store account. Cancel anytime in settings.</p>
+</div>
+</main>
+<!-- Fixed Bottom CTA -->
+<div class="fixed bottom-0 left-0 right-0 p-4 bg-background-light/95 dark:bg-background-dark/95 border-t border-slate-200 dark:border-slate-800 backdrop-blur-xl z-50">
+<div class="max-w-md mx-auto space-y-3">
+<button class="w-full bg-primary hover:bg-primary/90 text-slate-900 font-bold py-4 rounded-full shadow-[0_8px_20px_rgba(43,238,108,0.3)] transition-all active:scale-[0.98]">
+                Start 7-Day Free Trial
+            </button>
+<p class="text-center text-[10px] font-bold text-slate-500 tracking-wider uppercase">Unlock full access instantly</p>
+</div>
+</div>
+<!-- Bottom Nav (The Component from list) -->
+<div class="fixed bottom-0 hidden">
+<!-- Kept for structure but hidden to prioritize the Pro CTA for the membership screen -->
+<div class="flex gap-2 border-t border-[#f0f4f2] bg-white px-4 pb-3 pt-2">
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#61896f]" href="#">
+<div class="text-[#61896f] flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">home</span>
+</div>
+<p class="text-xs font-medium">Home</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#61896f]" href="#">
+<div class="text-[#61896f] flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">pets</span>
+</div>
+<p class="text-xs font-medium">Walks</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 text-[#61896f]" href="#">
+<div class="text-[#61896f] flex h-8 items-center justify-center">
+<span class="material-symbols-outlined">ecg_heart</span>
+</div>
+<p class="text-xs font-medium">Health</p>
+</a>
+<a class="just flex flex-1 flex-col items-center justify-end gap-1 rounded-full text-[#111813]" href="#">
+<div class="text-[#111813] flex h-8 items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1">workspace_premium</span>
+</div>
+<p class="text-xs font-medium">Pro</p>
+</a>
+</div>
+</div>
+</body></html>
